@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Typing Speed Test</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>⌨️ Typing Speed Test</h1>
+
+        <p class="subtitle">
+            Test your typing speed and accuracy
+        </p>
+
+        <div class="test-box">
+
+            <!-- Difficulty -->
+            <div class="difficulty">
+
+                <span>Difficulty:</span>
+            
+            <div class="difficulty-buttons">
+                <button
+                    class="difficulty-btn active"
+                    data-level="easy">
+                    Easy
+                </button>
+
+                <button
+                    class="difficulty-btn"
+                    data-level="medium">
+                    Medium
+                </button>
+
+                <button
+                    class="difficulty-btn"
+                    data-level="hard">
+                    Hard
+                </button>
+            </div>
+            </div>
+
+
+            <!-- Stats -->
+            <div class="stats">
+
+                <div class="stat">
+                    <span>⏱️ Time</span>
+                    <strong id="timer">60</strong>
+                    <small>seconds</small>
+                </div>
+
+                <div class="stat">
+                    <span>⚡ WPM</span>
+                    <strong id="wpm">0</strong>
+                    <small>words/min</small>
+                </div>
+
+                <div class="stat">
+                    <span>🎯 Accuracy</span>
+                    <strong id="accuracy">100</strong>
+                    <small>%</small>
+                </div>
+
+            </div>
+
+
+            <!-- Paragraph -->
+            <div class="paragraph-box">
+
+                <h3>Type the following paragraph:</h3>
+
+                <p id="textToType">
+                    Typing is a useful skill that helps us work faster
+                    and communicate better. Practice every day to improve
+                    your speed and accuracy.
+                </p>
+
+            </div>
+
+
+            <!-- Typing Area -->
+            <textarea
+                id="typingArea"
+                placeholder="Click Start Test and begin typing..."
+                disabled></textarea>
+
+
+            <!-- Start Button -->
+            <button
+                id="startBtn"
+                class="start-btn">
+                Start Test
+            </button>
+
+        </div>
+
+
+        <!-- Final Results -->
+        <div
+            class="result-box"
+            id="resultBox">
+
+            <h2>🎉 Test Completed!</h2>
+
+            <div class="results">
+
+                <div>
+                    <span>WPM</span>
+                    <strong id="finalWpm">0</strong>
+                </div>
+
+                <div>
+                    <span>Accuracy</span>
+                    <strong id="finalAccuracy">0%</strong>
+                </div>
+
+                <div>
+                    <span>Time Taken</span>
+                    <strong id="finalTime">0 sec</strong>
+                </div>
+
+            </div>
+
+            <button
+                id="restartBtn"
+                class="restart-btn">
+                🔄 Test Again
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
